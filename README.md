@@ -57,14 +57,6 @@ Currently studying **Information Security** and working as a **Junior Full Stack
 
 ---
 
-## Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VitorOliveira-Dev09&theme=tokyo-night&hide_border=true" />
-</div>
-
----
-
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=VitorOliveira-Dev09&color=0A66C2&style=flat&label=profile+views" />
 </div>
